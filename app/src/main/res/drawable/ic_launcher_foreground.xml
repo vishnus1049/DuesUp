@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Upward arrow over a settled baseline: dues going up, then cleared -->
+    <path android:fillColor="#FFFFFF" android:pathData="M54,30 L73,51 L61,51 L61,70 L47,70 L47,51 L35,51 Z" />
+    <path android:fillColor="#7FD3D8" android:pathData="M35,75 L73,75 L73,81 L35,81 Z" />
+</vector>

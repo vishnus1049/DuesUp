@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.DuesUp" parent="android:Theme.Material.NoActionBar" />
+</resources>
